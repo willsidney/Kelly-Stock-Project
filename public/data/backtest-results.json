@@ -1,13 +1,13 @@
 {
   "status": "ok",
   "reason": null,
-  "snapshotCount": 123,
-  "rebalanceSnapshotCount": 25,
+  "snapshotCount": 129,
+  "rebalanceSnapshotCount": 26,
   "schedule": "weekly",
   "benchmark": "SPY",
   "transactionCostBps": 10.0,
   "evidenceStart": "2026-06-24",
-  "evidenceEnd": "2026-12-04",
+  "evidenceEnd": "2026-12-12",
   "modelFormulaVersions": {
     "v13": [
       "v13.0.0"
@@ -18,84 +18,84 @@
   },
   "models": {
     "v13_top_10": {
-      "periods": 24,
-      "totalDays": 163,
-      "cumulativeReturn": 0.1434202848066941,
-      "annualizedReturn": 0.3500142363792236,
-      "periodVolatilityAnnualized": 0.1665396424935591,
-      "sharpeLike": 2.101687208754278,
+      "periods": 25,
+      "totalDays": 171,
+      "cumulativeReturn": 0.10619379891211222,
+      "annualizedReturn": 0.2403888862435566,
+      "periodVolatilityAnnualized": 0.17098450938225215,
+      "sharpeLike": 1.4059103196661187,
       "maxDrawdown": 0.10576431384623748,
-      "hitRate": 0.625,
-      "averagePeriodReturn": 0.00585522066223405,
+      "hitRate": 0.6,
+      "averagePeriodReturn": 0.00431471950299764,
       "bestPeriod": 0.045985190931199994,
       "worstPeriod": -0.05571710986309308
     },
     "v13_top_20": {
-      "periods": 24,
-      "totalDays": 163,
-      "cumulativeReturn": 0.13862024971469022,
-      "annualizedReturn": 0.3373566367942167,
-      "periodVolatilityAnnualized": 0.14260278684435157,
-      "sharpeLike": 2.365708582977663,
+      "periods": 25,
+      "totalDays": 171,
+      "cumulativeReturn": 0.10602200219442426,
+      "annualizedReturn": 0.23997773652096144,
+      "periodVolatilityAnnualized": 0.14624979495309967,
+      "sharpeLike": 1.6408757126662574,
       "maxDrawdown": 0.09049669098465672,
-      "hitRate": 0.625,
-      "averagePeriodReturn": 0.005610023635730971,
+      "hitRate": 0.56,
+      "averagePeriodReturn": 0.004235268253629806,
       "bestPeriod": 0.03746080222499087,
       "worstPeriod": -0.038247605705714297
     },
     "v14_top_10": {
-      "periods": 24,
-      "totalDays": 163,
-      "cumulativeReturn": 0.1844973460350139,
-      "annualizedReturn": 0.4610404185578605,
-      "periodVolatilityAnnualized": 0.14251478212102628,
-      "sharpeLike": 3.235035774508894,
+      "periods": 25,
+      "totalDays": 171,
+      "cumulativeReturn": 0.14299825270544986,
+      "annualizedReturn": 0.33014330053332985,
+      "periodVolatilityAnnualized": 0.1479989964674161,
+      "sharpeLike": 2.2307131022068463,
       "maxDrawdown": 0.06110570960864256,
-      "hitRate": 0.5833333333333334,
-      "averagePeriodReturn": 0.00726515838726232,
+      "hitRate": 0.56,
+      "averagePeriodReturn": 0.005560929903181263,
       "bestPeriod": 0.045549710243240484,
-      "worstPeriod": -0.026395748778291615
+      "worstPeriod": -0.028131662651311923
     },
     "v14_top_20": {
-      "periods": 24,
-      "totalDays": 163,
-      "cumulativeReturn": 0.15565324004756054,
-      "annualizedReturn": 0.38257098676887824,
-      "periodVolatilityAnnualized": 0.13902979615235292,
-      "sharpeLike": 2.7517193965360187,
+      "periods": 25,
+      "totalDays": 171,
+      "cumulativeReturn": 0.11461861543837193,
+      "annualizedReturn": 0.2606403627024967,
+      "periodVolatilityAnnualized": 0.14494208809614853,
+      "sharpeLike": 1.7982379454171984,
       "maxDrawdown": 0.05106882785105258,
-      "hitRate": 0.7083333333333334,
-      "averagePeriodReturn": 0.006222860741026171,
+      "hitRate": 0.68,
+      "averagePeriodReturn": 0.0045427156899738984,
       "bestPeriod": 0.03856713891090001,
       "worstPeriod": -0.0336788624122575
     }
   },
   "baselines": {
     "equal_universe": {
-      "periods": 24,
-      "totalDays": 163,
-      "cumulativeReturn": 0.03610398879860344,
-      "annualizedReturn": 0.08266015647413538,
-      "periodVolatilityAnnualized": 0.09327197198626162,
-      "sharpeLike": 0.8862271775095599,
-      "maxDrawdown": 0.050979729354099626,
-      "hitRate": 0.5416666666666666,
-      "averagePeriodReturn": 0.001558979373750331,
+      "periods": 25,
+      "totalDays": 171,
+      "cumulativeReturn": 0.0013478919761211738,
+      "annualizedReturn": 0.002879279293873438,
+      "periodVolatilityAnnualized": 0.09792723416896537,
+      "sharpeLike": 0.02940223236475237,
+      "maxDrawdown": 0.05372422297644889,
+      "hitRate": 0.48,
+      "averagePeriodReturn": 0.00014236427267363925,
       "bestPeriod": 0.024665809203075702,
       "worstPeriod": -0.02955060720788737
     },
     "SPY": {
-      "periods": 22,
-      "totalDays": 151,
-      "cumulativeReturn": -0.0318524792368553,
-      "annualizedReturn": -0.0752643000814126,
-      "periodVolatilityAnnualized": 0.088532169967694,
-      "sharpeLike": -0.8501350425373857,
-      "maxDrawdown": 0.06925944973000762,
-      "hitRate": 0.36363636363636365,
-      "averagePeriodReturn": -0.001398769483452512,
+      "periods": 23,
+      "totalDays": 159,
+      "cumulativeReturn": -0.0621569540173631,
+      "annualizedReturn": -0.13697759391241626,
+      "periodVolatilityAnnualized": 0.09360952488935269,
+      "sharpeLike": -1.4632869259226027,
+      "maxDrawdown": 0.09322447930059137,
+      "hitRate": 0.34782608695652173,
+      "averagePeriodReturn": -0.0027059694499667005,
       "bestPeriod": 0.02513902231122045,
-      "worstPeriod": -0.020140496203354008
+      "worstPeriod": -0.021979088665169066
     }
   },
   "periods": [
@@ -2650,17 +2650,17 @@
     },
     {
       "startDate": "2026-11-30",
-      "endDate": "2026-12-04",
-      "days": 4,
+      "endDate": "2026-12-07",
+      "days": 7,
       "tradableStocks": 264,
-      "equalUniverseReturn": 0.007604062029872591,
-      "equalUniverseGrossReturn": 0.007604062029872591,
+      "equalUniverseReturn": -0.002357452740502438,
+      "equalUniverseGrossReturn": -0.002357452740502438,
       "equalUniverseTurnover": 0.0,
-      "benchmarkReturn": -0.004892983079572422,
-      "benchmarkGrossReturn": -0.004892983079572422,
+      "benchmarkReturn": -0.0143782631276822,
+      "benchmarkGrossReturn": -0.0143782631276822,
       "v13_top_10": {
-        "return": 0.005471322998261824,
-        "grossReturn": 0.00568659162832799,
+        "return": 0.0026157819986864592,
+        "grossReturn": 0.0028310506287526254,
         "turnover": 0.21526863006616595,
         "transactionCost": 0.00021526863006616595,
         "tickers": [
@@ -2676,11 +2676,11 @@
           "WMB"
         ],
         "expectedReturn": 0.28200311532096345,
-        "expectedMinusActual": 0.2763165236926355
+        "expectedMinusActual": 0.27917206469221084
       },
       "v13_top_20": {
-        "return": 0.002271636792242235,
-        "grossReturn": 0.0025411353386943433,
+        "return": -0.002699751743336927,
+        "grossReturn": -0.0024302531968848186,
         "turnover": 0.2694985464521086,
         "transactionCost": 0.00026949854645210857,
         "tickers": [
@@ -2706,11 +2706,11 @@
           "ORCL"
         ],
         "expectedReturn": 0.3236627238511315,
-        "expectedMinusActual": 0.32112158851243716
+        "expectedMinusActual": 0.3260929770480163
       },
       "v14_top_10": {
-        "return": 0.014856521803260003,
-        "grossReturn": 0.015156556506996658,
+        "return": 0.00764763073980783,
+        "grossReturn": 0.007947665443544485,
         "turnover": 0.30003470373665525,
         "transactionCost": 0.00030003470373665523,
         "tickers": [
@@ -2726,11 +2726,11 @@
           "DLR"
         ],
         "expectedReturn": 0.27263895430019125,
-        "expectedMinusActual": 0.2574823977931946
+        "expectedMinusActual": 0.2646912888566468
       },
       "v14_top_20": {
-        "return": 0.007691032335789802,
-        "grossReturn": 0.007944735340612137,
+        "return": 2.0210403885879274e-06,
+        "grossReturn": 0.0002557240452109233,
         "turnover": 0.2537030048223354,
         "transactionCost": 0.0002537030048223354,
         "tickers": [
@@ -2756,15 +2756,126 @@
           "CVX"
         ],
         "expectedReturn": 0.3144307986717076,
-        "expectedMinusActual": 0.30648606333109546
+        "expectedMinusActual": 0.3141750746264967
+      }
+    },
+    {
+      "startDate": "2026-12-07",
+      "endDate": "2026-12-12",
+      "days": 5,
+      "tradableStocks": 264,
+      "equalUniverseReturn": -0.023894883382791932,
+      "equalUniverseGrossReturn": -0.023894883382791932,
+      "equalUniverseTurnover": 0.0,
+      "benchmarkReturn": -0.021979088665169066,
+      "benchmarkGrossReturn": -0.021979088665169066,
+      "v13_top_10": {
+        "return": -0.029801767319100832,
+        "grossReturn": -0.029537121164582444,
+        "turnover": 0.26464615451838636,
+        "transactionCost": 0.00026464615451838637,
+        "tickers": [
+          "CI",
+          "PDD",
+          "FANG",
+          "OXY",
+          "TMUS",
+          "CTVA",
+          "UNH",
+          "NOW",
+          "SCHW",
+          "ROST"
+        ],
+        "expectedReturn": 0.3606507747004881,
+        "expectedMinusActual": 0.3901878958650706
+      },
+      "v13_top_20": {
+        "return": -0.02378747238121901,
+        "grossReturn": -0.023587723120987385,
+        "turnover": 0.19974926023162573,
+        "transactionCost": 0.00019974926023162573,
+        "tickers": [
+          "CI",
+          "PDD",
+          "FANG",
+          "OXY",
+          "TMUS",
+          "CTVA",
+          "UNH",
+          "NOW",
+          "SCHW",
+          "ROST",
+          "DLR",
+          "CVS",
+          "MRK",
+          "PNC",
+          "MSFT",
+          "COF",
+          "SNPS",
+          "ORCL",
+          "EQIX",
+          "BKNG"
+        ],
+        "expectedReturn": 0.38064057248943667,
+        "expectedMinusActual": 0.40422829561042406
+      },
+      "v14_top_10": {
+        "return": -0.028131662651311923,
+        "grossReturn": -0.027654256532591015,
+        "turnover": 0.47740611872090855,
+        "transactionCost": 0.0004774061187209086,
+        "tickers": [
+          "FANG",
+          "OXY",
+          "SCHW",
+          "EOG",
+          "CI",
+          "ROST",
+          "NU",
+          "MSFT",
+          "PDD",
+          "CTVA"
+        ],
+        "expectedReturn": 0.36505926097778596,
+        "expectedMinusActual": 0.392713517510377
+      },
+      "v14_top_20": {
+        "return": -0.028091754239879443,
+        "grossReturn": -0.02779322898468395,
+        "turnover": 0.298525255195495,
+        "transactionCost": 0.000298525255195495,
+        "tickers": [
+          "FANG",
+          "OXY",
+          "SCHW",
+          "EOG",
+          "CI",
+          "ROST",
+          "NU",
+          "MSFT",
+          "PDD",
+          "CTVA",
+          "C",
+          "JPM",
+          "CVS",
+          "AVGO",
+          "CVX",
+          "DLR",
+          "UNH",
+          "COF",
+          "GOOGL",
+          "APH"
+        ],
+        "expectedReturn": 0.3684717213522644,
+        "expectedMinusActual": 0.39626495033694836
       }
     }
   ],
   "readiness": {
     "status": "research_only",
-    "evidenceDays": 163,
+    "evidenceDays": 171,
     "minimumEvidenceDays": 90,
-    "benchmarkPeriods": 22,
+    "benchmarkPeriods": 23,
     "formulaVersionsMixed": false,
     "issues": []
   }
