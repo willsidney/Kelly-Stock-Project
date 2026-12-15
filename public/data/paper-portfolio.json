@@ -10,7 +10,7 @@
   "initialValue": 10000.0,
   "inceptionDate": "2026-07-01",
   "lastRebalanceDate": "2026-12-02",
-  "lastUpdated": "2026-12-15T02:56:12+00:00",
+  "lastUpdated": "2026-12-15T05:09:31+00:00",
   "latestSnapshot": "public/data/history/2026-12-15.json",
   "cumulativeCosts": 42.72056737265188,
   "benchmarkStartPrice": 748.98,
@@ -1793,7 +1793,7 @@
     },
     {
       "date": "2026-12-15",
-      "snapshotTime": "2026-12-15T02:56:12+00:00",
+      "snapshotTime": "2026-12-15T05:09:31+00:00",
       "portfolioValue": 10373.866806087124,
       "benchmarkValue": 9311.730620310287,
       "portfolioReturn": 0.03738668060871242,
