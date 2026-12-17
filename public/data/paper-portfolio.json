@@ -10,7 +10,7 @@
   "initialValue": 10000.0,
   "inceptionDate": "2026-07-01",
   "lastRebalanceDate": "2026-12-02",
-  "lastUpdated": "2026-12-17T01:28:07+00:00",
+  "lastUpdated": "2026-12-17T13:54:53+00:00",
   "latestSnapshot": "public/data/history/2026-12-17.json",
   "cumulativeCosts": 42.72056737265188,
   "benchmarkStartPrice": 748.98,
@@ -24,7 +24,7 @@
       "entryPrice": 186.77,
       "lastPrice": 162.59,
       "entryScore": 22.473940248528557,
-      "lastScore": 25.30042705965123,
+      "lastScore": 24.573933674061838,
       "enteredDate": "2026-12-02"
     },
     {
@@ -48,7 +48,7 @@
       "entryPrice": 267.48,
       "lastPrice": 247.4,
       "entryScore": 19.983273166444786,
-      "lastScore": 19.856180726090546,
+      "lastScore": 19.501783730977362,
       "enteredDate": "2026-12-02"
     },
     {
@@ -72,7 +72,7 @@
       "entryPrice": 42.46,
       "lastPrice": 43.94,
       "entryScore": 18.807342725925498,
-      "lastScore": 15.854494127130787,
+      "lastScore": 15.797306551469845,
       "enteredDate": "2026-12-02"
     },
     {
@@ -84,7 +84,7 @@
       "entryPrice": 81.0,
       "lastPrice": 76.74,
       "entryScore": 18.65441470987778,
-      "lastScore": 19.972649358498845,
+      "lastScore": 19.997634089790793,
       "enteredDate": "2026-12-02"
     },
     {
@@ -96,7 +96,7 @@
       "entryPrice": 152.65,
       "lastPrice": 134.25,
       "entryScore": 17.617298718485845,
-      "lastScore": 25.002643802747283,
+      "lastScore": 23.245658420036225,
       "enteredDate": "2026-12-02"
     },
     {
@@ -144,7 +144,7 @@
       "entryPrice": 376.65,
       "lastPrice": 357.59,
       "entryScore": 16.62766285584246,
-      "lastScore": 19.329487154600184,
+      "lastScore": 19.3252720920488,
       "enteredDate": "2026-12-02"
     },
     {
@@ -156,7 +156,7 @@
       "entryPrice": 8.26,
       "lastPrice": 7.58,
       "entryScore": 16.50318903843152,
-      "lastScore": 17.606503177569813,
+      "lastScore": 17.479695772050167,
       "enteredDate": "2026-12-02"
     },
     {
@@ -180,7 +180,7 @@
       "entryPrice": 119.09,
       "lastPrice": 105.46,
       "entryScore": 16.294157362297184,
-      "lastScore": 18.183594346034944,
+      "lastScore": 18.086772230513976,
       "enteredDate": "2026-12-02"
     },
     {
@@ -192,7 +192,7 @@
       "entryPrice": 475.46,
       "lastPrice": 422.29,
       "entryScore": 16.12262201250659,
-      "lastScore": 19.703864186782262,
+      "lastScore": 19.64500930453874,
       "enteredDate": "2026-12-02"
     },
     {
@@ -204,7 +204,7 @@
       "entryPrice": 169.93,
       "lastPrice": 167.77,
       "entryScore": 15.807369639595544,
-      "lastScore": 15.741652817797783,
+      "lastScore": 15.7041500264085,
       "enteredDate": "2026-12-02"
     },
     {
@@ -216,7 +216,7 @@
       "entryPrice": 1332.5,
       "lastPrice": 1329.46,
       "entryScore": 15.608519067526453,
-      "lastScore": 14.27180783925123,
+      "lastScore": 14.333751638294128,
       "enteredDate": "2026-12-02"
     },
     {
@@ -228,7 +228,7 @@
       "entryPrice": 213.61,
       "lastPrice": 192.81,
       "entryScore": 15.52849531252963,
-      "lastScore": 22.043993300557887,
+      "lastScore": 22.0410406717369,
       "enteredDate": "2026-12-02"
     },
     {
@@ -252,7 +252,7 @@
       "entryPrice": 341.86,
       "lastPrice": 360.68,
       "entryScore": 15.228923037378026,
-      "lastScore": 13.421682075084396,
+      "lastScore": 13.41464671257174,
       "enteredDate": "2026-12-02"
     }
   ],
@@ -1815,7 +1815,7 @@
     },
     {
       "date": "2026-12-17",
-      "snapshotTime": "2026-12-17T01:28:07+00:00",
+      "snapshotTime": "2026-12-17T13:54:53+00:00",
       "portfolioValue": 10313.451234416038,
       "benchmarkValue": 9294.64071136746,
       "portfolioReturn": 0.031345123441603784,
