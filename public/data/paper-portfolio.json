@@ -10,8 +10,8 @@
   "initialValue": 10000.0,
   "inceptionDate": "2026-07-01",
   "lastRebalanceDate": "2026-12-02",
-  "lastUpdated": "2026-12-23T15:50:27+00:00",
-  "latestSnapshot": "public/data/history/2026-12-23.json",
+  "lastUpdated": "2026-12-24T00:23:51+00:00",
+  "latestSnapshot": "public/data/history/2026-12-24.json",
   "cumulativeCosts": 42.72056737265188,
   "benchmarkStartPrice": 748.98,
   "positions": [
@@ -22,9 +22,9 @@
       "shares": 3.571108854349078,
       "targetWeight": 0.060960774292070426,
       "entryPrice": 186.77,
-      "lastPrice": 171.755,
+      "lastPrice": 172.18,
       "entryScore": 22.473940248528557,
-      "lastScore": 22.60747087990381,
+      "lastScore": 22.517276678967132,
       "enteredDate": "2026-12-02"
     },
     {
@@ -34,9 +34,9 @@
       "shares": 11.106241287127073,
       "targetWeight": 0.05670329588491994,
       "entryPrice": 55.86,
-      "lastPrice": 51.81,
+      "lastPrice": 51.93,
       "entryScore": 20.474120277722328,
-      "lastScore": 22.978223690497387,
+      "lastScore": 22.890771284730445,
       "enteredDate": "2026-12-02"
     },
     {
@@ -46,9 +46,9 @@
       "shares": 2.2766616029278395,
       "targetWeight": 0.05565831633276863,
       "entryPrice": 267.48,
-      "lastPrice": 263.64,
+      "lastPrice": 262.76,
       "entryScore": 19.983273166444786,
-      "lastScore": 16.47543612939156,
+      "lastScore": 16.651216723878054,
       "enteredDate": "2026-12-02"
     },
     {
@@ -58,9 +58,9 @@
       "shares": 6.245815734712215,
       "targetWeight": 0.0533753880608816,
       "entryPrice": 93.5,
-      "lastPrice": 95.175,
+      "lastPrice": 95.33,
       "entryScore": 19.18319856647491,
-      "lastScore": 18.26331199436296,
+      "lastScore": 18.16055472107784,
       "enteredDate": "2026-12-02"
     },
     {
@@ -70,9 +70,9 @@
       "shares": 13.696909066642414,
       "targetWeight": 0.05315484175410269,
       "entryPrice": 42.46,
-      "lastPrice": 44.355,
+      "lastPrice": 44.4,
       "entryScore": 18.807342725925498,
-      "lastScore": 14.926911461201056,
+      "lastScore": 14.826816815621166,
       "enteredDate": "2026-12-02"
     },
     {
@@ -82,9 +82,9 @@
       "shares": 7.135909143907986,
       "targetWeight": 0.05282926858467933,
       "entryPrice": 81.0,
-      "lastPrice": 79.79,
+      "lastPrice": 79.34,
       "entryScore": 18.65441470987778,
-      "lastScore": 18.243923118177012,
+      "lastScore": 18.50933872934317,
       "enteredDate": "2026-12-02"
     },
     {
@@ -94,9 +94,9 @@
       "shares": 3.628243224424676,
       "targetWeight": 0.0506213203675798,
       "entryPrice": 152.65,
-      "lastPrice": 146.36,
+      "lastPrice": 146.37,
       "entryScore": 17.617298718485845,
-      "lastScore": 17.297527062527486,
+      "lastScore": 17.29117242304256,
       "enteredDate": "2026-12-02"
     },
     {
@@ -106,9 +106,9 @@
       "shares": 1.0588301196267624,
       "targetWeight": 0.050297261508979445,
       "entryPrice": 519.73,
-      "lastPrice": 518.01,
+      "lastPrice": 522.31,
       "entryScore": 17.46508200352677,
-      "lastScore": 18.12412182853459,
+      "lastScore": 17.386395900634856,
       "enteredDate": "2026-12-02"
     },
     {
@@ -118,9 +118,9 @@
       "shares": 1.562288649397756,
       "targetWeight": 0.05006260640009039,
       "entryPrice": 350.6,
-      "lastPrice": 348.3,
+      "lastPrice": 346.31,
       "entryScore": 17.354859959365623,
-      "lastScore": 16.697706090738613,
+      "lastScore": 16.982556432654356,
       "enteredDate": "2026-12-02"
     },
     {
@@ -130,9 +130,9 @@
       "shares": 2.543924782379641,
       "targetWeight": 0.04947380784280022,
       "entryPrice": 212.78,
-      "lastPrice": 194.55,
+      "lastPrice": 196.16,
       "entryScore": 17.350550860096103,
-      "lastScore": 16.807224879107036,
+      "lastScore": 16.478627386085947,
       "enteredDate": "2026-12-02"
     },
     {
@@ -142,9 +142,9 @@
       "shares": 1.4092657901343357,
       "targetWeight": 0.048514454060785514,
       "entryPrice": 376.65,
-      "lastPrice": 384.8,
+      "lastPrice": 383.4,
       "entryScore": 16.62766285584246,
-      "lastScore": 15.353691060196063,
+      "lastScore": 15.571662440599768,
       "enteredDate": "2026-12-02"
     },
     {
@@ -154,9 +154,9 @@
       "shares": 63.91048654603976,
       "targetWeight": 0.04824945791232269,
       "entryPrice": 8.26,
-      "lastPrice": 7.57,
+      "lastPrice": 7.67,
       "entryScore": 16.50318903843152,
-      "lastScore": 17.03618598160578,
+      "lastScore": 16.674129694995845,
       "enteredDate": "2026-12-02"
     },
     {
@@ -166,9 +166,9 @@
       "shares": 5.916518003238639,
       "targetWeight": 0.047962917835900135,
       "entryPrice": 88.695,
-      "lastPrice": 90.085,
+      "lastPrice": 89.88,
       "entryScore": 16.368595621280235,
-      "lastScore": 15.599567970196073,
+      "lastScore": 15.713759592844333,
       "enteredDate": "2026-12-02"
     },
     {
@@ -178,9 +178,9 @@
       "shares": 4.3386512391581205,
       "targetWeight": 0.04722481914782291,
       "entryPrice": 119.09,
-      "lastPrice": 110.24,
+      "lastPrice": 111.48,
       "entryScore": 16.294157362297184,
-      "lastScore": 16.82347851836106,
+      "lastScore": 16.498044754174455,
       "enteredDate": "2026-12-02"
     },
     {
@@ -190,9 +190,9 @@
       "shares": 1.07831245796911,
       "targetWeight": 0.046859632251773434,
       "entryPrice": 475.46,
-      "lastPrice": 456.53,
+      "lastPrice": 460.21,
       "entryScore": 16.12262201250659,
-      "lastScore": 17.759127983517338,
+      "lastScore": 17.48455260781296,
       "enteredDate": "2026-12-02"
     },
     {
@@ -202,9 +202,9 @@
       "shares": 2.9738794666043957,
       "targetWeight": 0.04618848175319599,
       "entryPrice": 169.93,
-      "lastPrice": 172.665,
+      "lastPrice": 173.76,
       "entryScore": 15.807369639595544,
-      "lastScore": 14.372675141693964,
+      "lastScore": 14.09645304000371,
       "enteredDate": "2026-12-02"
     },
     {
@@ -214,9 +214,9 @@
       "shares": 0.3757745257401934,
       "targetWeight": 0.045765142638079355,
       "entryPrice": 1332.5,
-      "lastPrice": 1343.52,
+      "lastPrice": 1365.01,
       "entryScore": 15.608519067526453,
-      "lastScore": 13.992452037435218,
+      "lastScore": 13.65568008171766,
       "enteredDate": "2026-12-02"
     },
     {
@@ -226,9 +226,9 @@
       "shares": 2.3650451495177625,
       "targetWeight": 0.04617440238122938,
       "entryPrice": 213.61,
-      "lastPrice": 208.16,
+      "lastPrice": 208.5,
       "entryScore": 15.52849531252963,
-      "lastScore": 17.338323427986417,
+      "lastScore": 17.213768973713236,
       "enteredDate": "2026-12-02"
     },
     {
@@ -238,9 +238,9 @@
       "shares": 38.13836097197394,
       "targetWeight": 0.044966802046665984,
       "entryPrice": 12.9,
-      "lastPrice": 13.1,
+      "lastPrice": 13.24,
       "entryScore": 15.233523047456845,
-      "lastScore": 15.29070290292557,
+      "lastScore": 14.899086229223657,
       "enteredDate": "2026-12-02"
     },
     {
@@ -250,9 +250,9 @@
       "shares": 1.438827910622307,
       "targetWeight": 0.044957008943352104,
       "entryPrice": 341.86,
-      "lastPrice": 395.585,
+      "lastPrice": 399.65,
       "entryScore": 15.228923037378026,
-      "lastScore": 10.697047450646501,
+      "lastScore": 10.347253434007534,
       "enteredDate": "2026-12-02"
     }
   ],
@@ -1867,16 +1867,27 @@
       "excessReturn": 0.10472981035531981,
       "transactionCost": 0.0,
       "rebalanced": false
+    },
+    {
+      "date": "2026-12-24",
+      "snapshotTime": "2026-12-24T00:23:51+00:00",
+      "portfolioValue": 10828.685890641596,
+      "benchmarkValue": 9805.869315602555,
+      "portfolioReturn": 0.08286858906415961,
+      "benchmarkReturn": -0.019413068439744552,
+      "excessReturn": 0.10228165750390417,
+      "transactionCost": 0.0,
+      "rebalanced": false
     }
   ],
   "summary": {
-    "portfolioValue": 10788.012141311214,
-    "benchmarkValue": 9740.714037758016,
-    "portfolioReturn": 0.0788012141311214,
-    "benchmarkReturn": -0.025928596224198408,
-    "excessReturn": 0.10472981035531981,
+    "portfolioValue": 10828.685890641596,
+    "benchmarkValue": 9805.869315602555,
+    "portfolioReturn": 0.08286858906415961,
+    "benchmarkReturn": -0.019413068439744552,
+    "excessReturn": 0.10228165750390417,
     "maxDrawdown": 0.11121372793884376,
-    "evidenceDays": 131
+    "evidenceDays": 132
   },
   "requiresReset": false
 }
