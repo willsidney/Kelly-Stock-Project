@@ -10,8 +10,8 @@
   "initialValue": 10000.0,
   "inceptionDate": "2026-07-01",
   "lastRebalanceDate": "2026-12-02",
-  "lastUpdated": "2026-12-25T15:47:13+00:00",
-  "latestSnapshot": "public/data/history/2026-12-25.json",
+  "lastUpdated": "2026-12-26T00:02:13+00:00",
+  "latestSnapshot": "public/data/history/2026-12-26.json",
   "cumulativeCosts": 42.72056737265188,
   "benchmarkStartPrice": 748.98,
   "positions": [
@@ -1889,6 +1889,17 @@
       "excessReturn": 0.10094742080860342,
       "transactionCost": 0.0,
       "rebalanced": false
+    },
+    {
+      "date": "2026-12-26",
+      "snapshotTime": "2026-12-26T00:02:13+00:00",
+      "portfolioValue": 10892.648658672164,
+      "benchmarkValue": 9883.17445058613,
+      "portfolioReturn": 0.08926486586721638,
+      "benchmarkReturn": -0.011682554941387036,
+      "excessReturn": 0.10094742080860342,
+      "transactionCost": 0.0,
+      "rebalanced": false
     }
   ],
   "summary": {
@@ -1898,7 +1909,7 @@
     "benchmarkReturn": -0.011682554941387036,
     "excessReturn": 0.10094742080860342,
     "maxDrawdown": 0.11121372793884376,
-    "evidenceDays": 133
+    "evidenceDays": 134
   },
   "requiresReset": false
 }
