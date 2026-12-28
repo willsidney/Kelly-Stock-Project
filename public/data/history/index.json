@@ -1660,8 +1660,8 @@
   {
     "date": "2026-12-28",
     "file": "2026-12-28.json",
-    "snapshotTime": "2026-12-28T17:22:35+00:00",
-    "mode": "full",
+    "snapshotTime": "2026-12-28T19:03:44+00:00",
+    "mode": "prices",
     "reason": "Yahoo refresh",
     "stockCount": 268,
     "modelReadyCount": 264,
