@@ -1668,5 +1668,17 @@
     "benchmarks": [
       "SPY"
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "file": "2026-12-29.json",
+    "snapshotTime": "2026-12-29T03:00:09+00:00",
+    "mode": "prices",
+    "reason": "Yahoo refresh",
+    "stockCount": 268,
+    "modelReadyCount": 264,
+    "benchmarks": [
+      "SPY"
+    ]
   }
 ]
