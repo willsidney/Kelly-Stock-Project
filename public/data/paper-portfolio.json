@@ -10,7 +10,7 @@
   "initialValue": 10000.0,
   "inceptionDate": "2026-07-01",
   "lastRebalanceDate": "2027-01-01",
-  "lastUpdated": "2027-01-01T01:26:32+00:00",
+  "lastUpdated": "2027-01-01T15:31:32+00:00",
   "latestSnapshot": "public/data/history/2027-01-01.json",
   "cumulativeCosts": 46.107366084895965,
   "benchmarkStartPrice": 748.98,
@@ -36,7 +36,7 @@
       "entryPrice": 53.13,
       "lastPrice": 53.13,
       "entryScore": 21.98014506110166,
-      "lastScore": 21.98014506110166,
+      "lastScore": 21.979798494509968,
       "enteredDate": "2027-01-01"
     },
     {
@@ -48,7 +48,7 @@
       "entryPrice": 92.25,
       "lastPrice": 92.25,
       "entryScore": 20.081646489425413,
-      "lastScore": 20.081646489425413,
+      "lastScore": 20.132259725695498,
       "enteredDate": "2027-01-01"
     },
     {
@@ -60,7 +60,7 @@
       "entryPrice": 512.51,
       "lastPrice": 512.51,
       "entryScore": 19.092522019580098,
-      "lastScore": 19.092522019580098,
+      "lastScore": 19.183987546040708,
       "enteredDate": "2027-01-01"
     },
     {
@@ -72,7 +72,7 @@
       "entryPrice": 79.63,
       "lastPrice": 79.63,
       "entryScore": 18.316410417650008,
-      "lastScore": 18.316410417650008,
+      "lastScore": 18.31654072333642,
       "enteredDate": "2027-01-01"
     },
     {
@@ -96,7 +96,7 @@
       "entryPrice": 86.48,
       "lastPrice": 86.48,
       "entryScore": 17.854425597665305,
-      "lastScore": 17.854425597665305,
+      "lastScore": 17.771853236165093,
       "enteredDate": "2027-01-01"
     },
     {
@@ -108,7 +108,7 @@
       "entryPrice": 76.93,
       "lastPrice": 76.93,
       "entryScore": 17.60023295877949,
-      "lastScore": 17.60023295877949,
+      "lastScore": 18.486841796405542,
       "enteredDate": "2027-01-01"
     },
     {
@@ -120,7 +120,7 @@
       "entryPrice": 109.7,
       "lastPrice": 109.7,
       "entryScore": 16.96210515204403,
-      "lastScore": 16.96210515204403,
+      "lastScore": 16.962466207536426,
       "enteredDate": "2027-01-01"
     },
     {
@@ -132,7 +132,7 @@
       "entryPrice": 195.49,
       "lastPrice": 195.49,
       "entryScore": 16.759278246218166,
-      "lastScore": 16.759278246218166,
+      "lastScore": 16.7974575820864,
       "enteredDate": "2027-01-01"
     },
     {
@@ -156,7 +156,7 @@
       "entryPrice": 76.04,
       "lastPrice": 76.04,
       "entryScore": 16.54176064122338,
-      "lastScore": 16.54176064122338,
+      "lastScore": 16.547071695880376,
       "enteredDate": "2027-01-01"
     },
     {
@@ -168,7 +168,7 @@
       "entryPrice": 350.1,
       "lastPrice": 350.1,
       "entryScore": 16.374494759247746,
-      "lastScore": 16.374494759247746,
+      "lastScore": 16.38926437522721,
       "enteredDate": "2027-01-01"
     },
     {
@@ -180,7 +180,7 @@
       "entryPrice": 264.13,
       "lastPrice": 264.13,
       "entryScore": 16.31668168401451,
-      "lastScore": 16.31668168401451,
+      "lastScore": 16.31662546203328,
       "enteredDate": "2027-01-01"
     },
     {
@@ -204,7 +204,7 @@
       "entryPrice": 76.54,
       "lastPrice": 76.54,
       "entryScore": 16.099335522181597,
-      "lastScore": 16.099335522181597,
+      "lastScore": 16.134800940729708,
       "enteredDate": "2027-01-01"
     },
     {
@@ -228,7 +228,7 @@
       "entryPrice": 12.73,
       "lastPrice": 12.73,
       "entryScore": 16.07202353209684,
-      "lastScore": 16.07202353209684,
+      "lastScore": 16.07990932298439,
       "enteredDate": "2027-01-01"
     },
     {
@@ -252,7 +252,7 @@
       "entryPrice": 166.28,
       "lastPrice": 166.28,
       "entryScore": 15.974021930235791,
-      "lastScore": 15.974021930235791,
+      "lastScore": 15.973300047004777,
       "enteredDate": "2027-01-01"
     }
   ],
@@ -1975,14 +1975,14 @@
     },
     {
       "date": "2027-01-01",
-      "snapshotTime": "2027-01-01T01:26:32+00:00",
+      "snapshotTime": "2027-01-01T15:31:32+00:00",
       "portfolioValue": 10755.173110284242,
       "benchmarkValue": 9658.60236588427,
       "portfolioReturn": 0.07551731102842418,
       "benchmarkReturn": -0.03413976341157299,
       "excessReturn": 0.10965707443999717,
-      "transactionCost": 3.3867987122440844,
-      "rebalanced": true
+      "transactionCost": 0.0,
+      "rebalanced": false
     }
   ],
   "summary": {
